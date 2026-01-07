@@ -1,0 +1,7 @@
+{
+  "name": "Victória Express APP",
+  "description": "Uma experiência de compra premium, rápida e segura. Explore nosso catálogo exclusivo com entregas eficientes e suporte dedicado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
